@@ -185,11 +185,7 @@ describe('BTHomeStart', () => {
   });
 
   test('should log and exit when the scan CLI path cannot start discovery', async () => {
-    const processOnSpy = vi.spyOn(process, 'on').mockImplementation(((event: string, handler: (...args: unknown[]) => Promise<void>) => {
-      void event;
-      void handler;
-      return process;
-    }) as typeof process.on);
+    const processOnSpy = vi.spyOn(process, 'on').mockImplementation(() => process);
     const processExitSpy = vi.spyOn(process, 'exit').mockImplementation(mockProcessExit);
     const noble = configureNoble();
 
