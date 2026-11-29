@@ -206,8 +206,8 @@ export class BTHome extends EventEmitter<BTHomeEvents> {
    */
   private handleDiscovery = (peripheral: Peripheral): void => {
     if (this.filterBle) {
-      let assignedNumber: string | undefined = undefined;
-      let manufacturerData: string | undefined = undefined;
+      let assignedNumber: string | undefined;
+      let manufacturerData: string | undefined;
       if (peripheral.advertisement.manufacturerData && peripheral.advertisement.manufacturerData.length >= 2) {
         assignedNumber = '0x' + peripheral.advertisement.manufacturerData.readUInt16LE(0).toString(16).padStart(4, '0');
         manufacturerData = '0x' + peripheral.advertisement.manufacturerData.toString('hex');
