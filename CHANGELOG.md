@@ -31,6 +31,10 @@ If you like this project and find it useful, please consider giving it a star on
 
 ---
 
+## [1.3.2] - Dev branch
+
+<a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
+
 ## [1.3.1] - 2026-11-29
 
 ### Changed
